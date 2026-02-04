@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Galerie</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <h2>Upload public (foto/video) + galerie live</h2>
+
+  <div class="bar">
+    <input id="file" type="file" accept="image/*,video/*" />
+    <button id="btn" disabled>Upload</button>
+    <span id="status"></span>
+  </div>
+
+  <div id="gallery" class="gallery"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
